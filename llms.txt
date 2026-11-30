@@ -7,7 +7,16 @@ Machine-readable business facts: https://www.agingsafelybaths.com/facts.json
 Installed walk-in tub jobs: no published price; installed pricing depends on the bathroom and the model, quoted free in writing. Supply-only prices: by written quote.
 Process: itemized written quote by phone or from photos; no high-pressure sales visit; a factory-certified tech does a full site visit before an installed job.
 Warranty: each maker's terms apply. Hydro Dimensions: lifetime on shell, frame, finish, door seal, motors and controls. Ella's Bubbles: lifetime on shell, frame and door gasket. Meditub: 10 years on shell, lifetime door seal. Rane: 5 years on shell, lifetime door seal. ANZZI: lifetime on the door seal.
-Updated: 2026-11-17
+Updated: 2026-11-30
+
+## Key facts
+- Business: Aging Safely Baths & More, LLC ("Aging Safely Baths"), Denver, Colorado. In business since 2012. BBB accredited A+ since 2012.
+- Phone: 1-888-779-2284. Email: sales@agingsafelybaths.com.
+- Service area: all 50 US states (installation by factory-certified installers) and Canada (supply only).
+- Brands: Hydro Dimensions (preferred tubs, lifetime warranty on the tub), Bestbath (preferred showers, the only fully USA-made line carried), Ella's Bubbles (authorized dealer since 2012), Meditub, Rane (Bestbath), ANZZI.
+- Buying options: supply only or fully installed, for every model. Pricing is by free written quote; no prices are published.
+- Quotes: by phone, by the quote form, or from photos of the bathroom. For installed jobs a factory-certified tech does a full site visit before installation.
+- No bathing product eliminates fall risk; walk-in tubs are designed to help reduce it.
 
 ## Brands
 - [Hydro Dimensions](https://walkintubs4less.com/brands/hydro-dimensions/): 17 models. Best value: broadest warranty, everyday sizes.
@@ -22,10 +31,11 @@ Updated: 2026-11-17
 - [Fully installed: delivery, removal and installation](https://walkintubs4less.com/white-glove/)
 - [Compare tubs side by side](https://walkintubs4less.com/compare/)
 - [Specs and rough-in dimensions for every model](https://walkintubs4less.com/specs/)
-- [Fit planner](https://walkintubs4less.com/planner/)
+- [Fit planner: doorway, alcove, water heater, optional step-in and seat width limits](https://walkintubs4less.com/planner/)
 - [Get a written price](https://walkintubs4less.com/quote/)
 - [Buying FAQ](https://walkintubs4less.com/faq/)
 - [About](https://walkintubs4less.com/about/)
+- [Accessibility statement](https://walkintubs4less.com/accessibility/)
 
 ## Guides
 - [How to Buy a Walk-In Tub Online Without Getting Burned](https://walkintubs4less.com/guides/buy-walk-in-tub-online/): Buying a walk-in tub online? Check door and drain side, curbside vs white glove freight, delivery inspection and return terms before you pay.
@@ -34,6 +44,7 @@ Updated: 2026-11-17
 - [Walk-In Tub Delivery: Will It Fit Through My Door?](https://walkintubs4less.com/guides/walk-in-tub-delivery-will-it-fit/): Most walk-in tubs are 26 to 32 inches wide. How to measure doors, halls and turns, and curbside vs white glove walk-in tub delivery explained.
 - [Walk-In Tub Statistics 2026: Real Numbers, Every One Sourced](https://walkintubs4less.com/guides/walk-in-tub-statistics/): Walk-in tub statistics for 2026 from Census, CDC, AARP and CPSC, plus product counts from 71 tubs. Every number sourced, with myths flagged.
 - [Used Walk-In Tub for Sale? What to Check Before You Buy](https://walkintubs4less.com/guides/used-walk-in-tub-for-sale/): Thinking about a used walk-in tub? Check warranty transfer, door seal, drain, jets and fit, and compare the real cost with a new supply-only tub.
+- [Walk-In Tub on a Second Floor: Weight, Joists and What to Ask](https://walkintubs4less.com/guides/walk-in-tub-on-second-floor/): Filled-weight estimates for every catalog model with a published water capacity (water at 8.34 lb per gallon), how joists carry the load, the 40 psf IRC design live load, and 10 questions to ask before an upstairs install. Includes an upstairs load check tool.
 
 ## Products (outside width x length, inches; door)
 - [Hydro Dimensions 2645](https://walkintubs4less.com/tubs/hydro-dimensions-2645/): 26 x 45 in.; inward swing door; seat height 17 in.; step-in 6.5 in.
