@@ -99,7 +99,7 @@ p{margin:0 0 1em}
 .trust li{display:flex;gap:8px;align-items:center}
 .trust svg{flex:0 0 auto;color:#8fe3a1}
 .trust b{color:#fff}
-@media (min-width:900px){.trust ul{grid-template-columns:repeat(5,auto);justify-content:space-between;font-size:15px}}
+@media (min-width:900px){.trust ul{grid-template-columns:repeat(4,auto);justify-content:space-between;font-size:15px}}
 /* sections */
 .sec{padding:48px 0}
 .sec.alt{background:var(--sky2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
