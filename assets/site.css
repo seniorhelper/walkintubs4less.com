@@ -361,3 +361,8 @@ p{margin:0 0 1em}
 .frt-top{margin:14px 0;padding:14px 16px;border:2px solid var(--navy);border-radius:12px;background:var(--sky2)}
 .frt-top label{display:block;font-weight:800;color:var(--navy-d);margin:0 0 6px}
 .price-tbl td.dl{white-space:nowrap;font-weight:700;color:var(--navy-d)}
+
+/* 2026-12-22 footer credit line */
+.ftr .credit-row{border-top:1px solid var(--line);margin-top:14px;padding-top:10px;text-align:center;font-size:13.5px;color:var(--mute)}
+.ftr .credit a{display:inline-block;padding:6px 4px;color:var(--ink);text-decoration:underline}
+.heart{color:#c81e23}
