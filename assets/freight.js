@@ -1,7 +1,7 @@
 /* walkintubs4less.com freight by state (2026-12-22). Flat curbside freight; nothing is stored or sent. */
 (function () {
   "use strict";
-  var BASE = 500, EXTRA = 400;
+  var BASE = 250, EXTRA = 200;
   var FAR = { ella: "AZ CA ID MT NV NM OR UT WA WY", hydro: "AL CT DE DC FL GA IL IN KY ME MD MA MI MS NH NJ NY NC OH PA RI SC TN VT VA WV WI", medi: "AZ CA CO ID MT NV NM OR UT WA WY" };
   var QUOTE = " AK HI ";
   function usd(n) { return "$" + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
