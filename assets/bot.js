@@ -480,6 +480,7 @@
         if (!r.ok) { throw new Error("status " + r.status); }
         return r.text().then(function (t) { var j = null; try { j = JSON.parse(t); } catch (e) { /* not JSON */ } if (j && j.ok === false) { throw new Error("rejected"); } });
       }).then(function () {
+        try { window.dispatchEvent(new CustomEvent("eta:lead", { detail: { form: "chatbot-callback", source: "chatbot" } })); } catch (e2) { /* ignore */ }
         s.textContent = "Thank you. Your request was sent. We will call you back soon.";
         f.querySelector(".cn").textContent = "Close";
         add("b", clean("Got it. Your call-back request was sent. If you would rather talk now, call {phone}."), true);

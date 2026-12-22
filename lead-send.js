@@ -122,6 +122,7 @@
     var btn = f.querySelector("[type=submit]");
     if (btn) { btn.disabled = true; }
     sendToLeadServer(fd).then(function () {
+      try { window.dispatchEvent(new CustomEvent("eta:lead", { detail: { form: f.id || "", source: "form" } })); } catch (e2) { /* ignore */ }
       if (next && /^(https?:\/\/|\/)/.test(String(next))) { location.href = String(next); return; }
       var d = document.createElement("div");
       d.setAttribute("role", "status");

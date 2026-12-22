@@ -1,4 +1,4 @@
-/* walkintubs4less.com v2 (2026-11-17)
+/* walkintubs4less.com v2 (2026-11-17; buy button and two order forms 2026-12-22)
    1) Form guard (runs in the capture phase, before lead-send.js): blocks bots (filled honeypot or
       submit < 3 s after load), checks required fields + consent, pre-selects path/tub from ?path= / ?tub=.
       Sending is done by lead-send.js (unchanged).
@@ -25,6 +25,16 @@
       }
       var note = (q.get("note") || "").slice(0, 300);
       if (note) { var nn = $("#f-notes", f); if (nn) { nn.value = (nn.value ? nn.value + " | " : "") + note; } }
+    }
+    /* product page: buy button. Uses a hosted checkout link when one is set in checkout-links.js,
+       otherwise it opens the supply-only order-request form. */
+    $$("[data-buy]").forEach(function (a) {
+      var map = window.W4L_CHECKOUT || {}, u = map[a.getAttribute("data-buy")];
+      if (typeof u === "string" && /^https:\/\//.test(u)) { a.setAttribute("href", u); a.setAttribute("data-checkout", "1"); }
+    });
+    if (q.get("path") === "installed" || q.get("path") === "whiteglove") {
+      var qf = document.getElementById("quote-form");
+      if (qf && location.hash === "#price-form") { qf.scrollIntoView(); }
     }
     /* product page: path choice outside a form updates the price link */
     $$("[data-path-link]").forEach(function (a) {
@@ -165,6 +175,10 @@
     if (!name.value.trim()) { stop("Please enter your name."); name.focus(); return; }
     if ((phone.value.match(/\d/g) || []).length < 10) { stop("Please enter a 10-digit phone number so we can reach you."); phone.focus(); return; }
     if (zip && !/^\d{5}(-\d{4})?$/.test(zip.value.trim()) && !/^[A-Za-z]\d[A-Za-z][ -]?\d[A-Za-z]\d$/.test(zip.value.trim())) { stop("Please enter a 5-digit ZIP code (or a Canadian postal code)."); zip.focus(); return; }
+    var email = f.querySelector("[name=email]");
+    if (email && (email.required || email.value.trim()) && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email.value.trim())) { stop("Please enter an email address so we can send the written order."); email.focus(); return; }
+    var ack = f.querySelector("[name=ack_supply_only]");
+    if (ack && !ack.checked) { stop("Please tick the box to confirm you understand this request is for the tub only, without installation."); ack.focus(); return; }
     if (consent && !consent.checked) { stop("Please tick the box so we're allowed to contact you about your request."); consent.focus(); return; }
     if (err) { err.hidden = true; }
   }, true);

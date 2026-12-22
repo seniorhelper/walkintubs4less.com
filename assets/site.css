@@ -1,3 +1,8 @@
+/* Inter, SIL Open Font License 1.1, self-hosted */
+@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/inter-latin-400.woff2) format("woff2")}
+@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/inter-latin-600.woff2) format("woff2")}
+@font-face{font-family:Inter;font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/inter-latin-700.woff2) format("woff2")}
+@font-face{font-family:Inter;font-style:normal;font-weight:800;font-display:swap;src:url(/assets/fonts/inter-latin-800.woff2) format("woff2")}
 /* walkintubs4less.com design system v2 (2026-11-17). Bright, white, navy + green like the Aging Safely Baths logo. */
 :root{--navy:#12357a;--navy-d:#0c2557;--green:#1f7a33;--green-l:#e9f6ec;--teal:#0e6f7c;--sky:#eef5fb;--sky2:#f6f9fc;--line:#d9e3ee;--ink:#14213d;--mute:#4a5872;--gold:#f5b83d;--r:14px;--sh:0 1px 2px rgba(18,53,122,.06),0 8px 24px rgba(18,53,122,.08);--max:1200px}
 *{box-sizing:border-box}
@@ -304,3 +309,55 @@ p{margin:0 0 1em}
 .tool-out .data th,.tool-out .data td{white-space:normal;font-size:16px}
 .tool-out .data th{font-weight:600;color:var(--navy-d)}
 .tool-out .data td{text-align:right;white-space:nowrap}
+
+/* 2026-12-22 prices: two ways to buy, price display, order forms */
+.ways{display:grid;gap:12px;margin:0 0 12px}
+.way{border:2px solid var(--line);border-radius:14px;padding:14px 16px;background:#fff}
+.way-supply{border-color:var(--green);background:var(--green-l)}
+.way-h{font-size:19px;margin:0 0 6px;color:var(--navy-d)}
+.way-h span{font-weight:600;font-size:14.5px;color:var(--mute);margin-left:4px}
+.price{margin:0 0 4px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.price-lbl{font-size:14.5px;font-weight:700;color:var(--mute)}
+.price-num{font-size:32px;line-height:1.1;font-weight:800;color:var(--navy-d)}
+.price-num.call{font-size:22px}
+.price-note{font-size:14.5px;line-height:1.45;color:var(--ink);margin:0 0 8px}
+.way-list{margin:0 0 12px;padding-left:20px;font-size:14.5px;line-height:1.45;color:var(--ink)}
+.way-list li{margin:2px 0}
+.btn-buy{background:var(--green);color:#fff}
+.btn-buy:hover{background:#17602a;color:#fff}
+.way .src{margin-top:8px}
+.m0{margin-bottom:0}
+.forms2{align-items:start;margin-top:14px}
+.form-sum{margin:0;font-size:16px;line-height:1.5;color:var(--ink);background:var(--sky2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.pc-price{margin:2px 0 4px;font-size:14.5px;color:var(--mute)}
+.pc-price b{font-size:18px;color:var(--navy-d)}
+.pc-price.call{font-weight:700;color:var(--navy-d)}
+.opt-prices td{white-space:nowrap;text-align:right;font-weight:700}
+.price-tbl td.pr{white-space:nowrap;font-weight:800;color:var(--navy-d)}
+
+/* 2026-12-22 v3: two clear paths, freight by state, supply-only notice */
+.ways-h{font-size:15px;font-weight:800;letter-spacing:.02em;text-transform:uppercase;color:var(--mute);margin:0 0 8px}
+.ways-pick{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 12px}
+.ways-pick a{display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:76px;padding:10px 12px;border-radius:12px;text-decoration:none;color:#fff;background:var(--green);line-height:1.25}
+.ways-pick a+a{background:var(--navy-d)}
+.ways-pick b{font-size:16.5px}
+.ways-pick span{font-size:13.5px}
+.ways-pick a:hover,.ways-pick a:focus-visible{outline:3px solid var(--navy);outline-offset:2px;color:#fff}
+.way{padding:16px;scroll-margin-top:90px}
+.way-install{border-color:var(--navy);background:var(--sky2)}
+.way-h{font-size:21px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
+.way-h span{margin-left:0}
+.way-n{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--navy-d);color:#fff;font-size:17px;font-weight:800}
+.way-h .way-n{color:#fff;font-size:17px;font-weight:800}
+.way .btn.full{min-height:54px;font-size:18px;margin:4px 0 8px}
+.way-list{margin-top:10px}
+.frt{margin:8px 0 10px;padding:10px 12px;background:#fff;border:1px solid var(--line);border-radius:10px}
+.frt label{display:block;font-size:14.5px;font-weight:700;color:var(--navy-d);margin:0 0 4px}
+.frt select,.frt-top select{width:100%;max-width:340px;min-height:46px;font-size:16px;padding:8px 10px;border:2px solid var(--navy);border-radius:8px;background:#fff;color:var(--ink)}
+.frt-out{margin:8px 0 0;font-size:15px;line-height:1.45;color:var(--ink)}
+.frt-out b{color:var(--navy-d);font-size:17px}
+.notice{margin:10px 0;padding:10px 12px;border-left:5px solid #8a5a00;background:#fff8e6;border-radius:6px;font-size:14.5px;line-height:1.5;color:var(--ink)}
+.notice b{color:#5c3b00}
+.frt-top{margin:14px 0;padding:14px 16px;border:2px solid var(--navy);border-radius:12px;background:var(--sky2)}
+.frt-top label{display:block;font-weight:800;color:var(--navy-d);margin:0 0 6px}
+.price-tbl td.dl{white-space:nowrap;font-weight:700;color:var(--navy-d)}
