@@ -7,7 +7,7 @@ Machine-readable business facts: https://www.agingsafelybaths.com/facts.json
 Installed walk-in tub jobs: no published price; installed pricing depends on the bathroom and the model, quoted free in writing. Supply-only prices: listed on each tub page and at https://walkintubs4less.com/prices/ where checked; confirmed in writing before payment. Freight, installation and sales tax are not in the listed price. Supply-only means installation is not included; the tub must be installed to the maker's instructions and local code, by licensed trades where required, to keep the maker's warranty in effect.
 Process: itemized written quote by phone or from photos; no high-pressure sales visit; a factory-certified tech does a full site visit before an installed job.
 Warranty: each maker's terms apply. Hydro Dimensions: lifetime on shell, frame, finish, door seal, motors and controls. Ella's Bubbles: lifetime on shell, frame and door gasket. Meditub: 10 years on shell, lifetime door seal. Rane: 5 years on shell, lifetime door seal. ANZZI: lifetime on the door seal.
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 ## Key facts
 - Business: Aging Safely Baths & More, LLC ("Aging Safely Baths"), Denver, Colorado. In business since 2012. BBB accredited A+ since 2012.
@@ -37,9 +37,21 @@ Updated: 2026-12-22
 - [Get a written price](https://walkintubs4less.com/quote/)
 - [Buying FAQ](https://walkintubs4less.com/faq/)
 - [About](https://walkintubs4less.com/about/)
+- [Installer tech support by phone](https://walkintubs4less.com/tech-support/)
+- [Privacy](https://walkintubs4less.com/privacy/)
 - [Accessibility statement](https://walkintubs4less.com/accessibility/)
 
+## Shop by size, door and seat
+- [30x60, fits a tub space](https://walkintubs4less.com/walk-in-tubs/30x60/): 12 models, true lengths and drain positions. Supply-only prices.
+- [Under 48 inches long](https://walkintubs4less.com/walk-in-tubs/under-48-inches-long/): 16 short tubs for stalls and small baths. Supply-only prices.
+- [Outward swing door](https://walkintubs4less.com/walk-in-tubs/outward-swing-door/): 27 models with door widths. Supply-only prices.
+- [Wide seat, 24 in. and up](https://walkintubs4less.com/walk-in-tubs/wide-seat/): Ranked by the seat, not the shell. Supply-only prices.
+- [Soakers, no jets](https://walkintubs4less.com/walk-in-tubs/soaker-no-jets/): 43 posted prices, nothing to wire. Supply-only prices.
+- [Two-person](https://walkintubs4less.com/walk-in-tubs/two-person/): Four two-seat tubs and the hot water they need. Supply-only prices.
+
 ## Guides
+- [The Walk-In Tub Handoff Sheet for Your Plumber and Electrician](https://walkintubs4less.com/guides/plumber-electrician-handoff-sheet/): Print it and hand it over: drain centers by model, circuits by maker, water test steps and sign-off boxes.
+- [Freight Delivery Day: How to Inspect a Walk-In Tub Before You Sign](https://walkintubs4less.com/guides/freight-delivery-day-damage-inspection/): Crate weights, seven places damage hides, and the exact words to write on the delivery receipt.
 - [How to Buy a Walk-In Tub Online Without Getting Burned](https://walkintubs4less.com/guides/buy-walk-in-tub-online/): Buying a walk-in tub online? Check door and drain side, curbside vs white glove freight, delivery inspection and return terms before you pay.
 - [Home Depot, Lowe's and Costco Walk-In Tubs vs Buying From a Dealer](https://walkintubs4less.com/guides/home-depot-lowes-costco-walk-in-tubs/): What Home Depot, Lowe's and Costco walk-in tub listings actually include: delivery, installation, warranty and returns, compared with a dealer.
 - [Walk-In Tub Rough-In and Spec Sheet Decoder](https://walkintubs4less.com/guides/walk-in-tub-rough-in-specs/): Walk-in tub rough-in explained: drain location, door clearance, GFCI circuits, filled weight, leveling and access panels, from real spec sheets.
@@ -61,7 +73,7 @@ Updated: 2026-12-22
 - [Hydro Dimensions 3060](https://walkintubs4less.com/tubs/hydro-dimensions-3060/): 30.25 x 59.75 in.; inward swing door; seat height 16.75 in.; step-in 5.25 in. Supply-only price: $5,800 (soaker version (no jets)).
 - [Hydro Dimensions 3155D](https://walkintubs4less.com/tubs/hydro-dimensions-3155d/): 31 x 55 in.; inward swing door; seat height 17 in.; step-in 6 in. Supply-only price: $5,400 (soaker version (no jets)).
 - [Hydro Dimensions 3153](https://walkintubs4less.com/tubs/hydro-dimensions-3153/): 31.25 x 53.75 in.; inward swing door; seat height 17 in.; step-in 6 in. Supply-only price: $4,800 (soaker version (no jets)).
-- [Hydro Dimensions 3137](https://walkintubs4less.com/tubs/hydro-dimensions-3137/): 31.5 x 37.25 in.; inward swing door; seat height 16.5 in.; step-in 6.25 in. Supply-only price: $5,400 (soaker version (no jets)).
+- [Hydro Dimensions 3137](https://walkintubs4less.com/tubs/hydro-dimensions-3137/): 31.5 x 37.25 in.; outward swing door; seat height 16.5 in.; step-in 6.25 in. Supply-only price: $5,400 (soaker version (no jets)).
 - [Hydro Dimensions 3260](https://walkintubs4less.com/tubs/hydro-dimensions-3260/): 32 x 60 in.; inward swing door. Supply-only price: call for price.
 - [Hydro Dimensions 3260D](https://walkintubs4less.com/tubs/hydro-dimensions-3260d/): 32 x 60 in.; inward swing door; seat height 17 in.; step-in 6 in. Supply-only price: $5,400 (soaker version (no jets)).
 - [Hydro Dimensions 3252W](https://walkintubs4less.com/tubs/hydro-dimensions-3252w/): 32.25 x 51.5 in.; outward swing door; seat height 16.5 in.; step-in 7 in. Supply-only price: $5,400 (soaker version (no jets)).
@@ -98,7 +110,7 @@ Updated: 2026-12-22
 - [Ella's Bubbles Big4Two](https://walkintubs4less.com/tubs/ellas-bubbles-big4two/): 36 x 80 in.; outward swing door. Supply-only price: $10,660 (with hydro, air and foot massage jets).
 - [Meditub 2646](https://walkintubs4less.com/tubs/meditub-2646/): 26 x 46 in.; inward swing door. Supply-only price: $3,383 (soaking version (no jets), white).
 - [Meditub 2653](https://walkintubs4less.com/tubs/meditub-2653/): 26 x 53 in.; inward swing door. Supply-only price: $3,324 (soaking version (no jets), white).
-- [Meditub 2739](https://walkintubs4less.com/tubs/meditub-2739/): 27 x 39 in.; inward swing door. Supply-only price: $3,844 (soaking version (no jets), white).
+- [Meditub 2739](https://walkintubs4less.com/tubs/meditub-2739/): 27 x 39 in.; outward swing door. Supply-only price: $3,844 (soaking version (no jets), white).
 - [Meditub 2747](https://walkintubs4less.com/tubs/meditub-2747/): 27 x 47 in.; inward swing door. Supply-only price: $3,829 (soaking version (no jets), white).
 - [Meditub 2952](https://walkintubs4less.com/tubs/meditub-2952/): 29 x 52 in.; inward swing door. Supply-only price: $3,618 (soaking version (no jets), white).
 - [Meditub 2953WCA](https://walkintubs4less.com/tubs/meditub-2953wca/): 29 x 53 in.; outward swing door. Supply-only price: $4,677 (soaking version (no jets), white).
@@ -106,14 +118,14 @@ Updated: 2026-12-22
 - [Meditub 3054](https://walkintubs4less.com/tubs/meditub-3054/): 30 x 54 in.; inward swing door. Supply-only price: $3,427 (soaking version (no jets), white).
 - [Meditub 3060](https://walkintubs4less.com/tubs/meditub-3060/): 30 x 60 in.; inward swing door. Supply-only price: call for price.
 - [Meditub 3060WCA](https://walkintubs4less.com/tubs/meditub-3060wca/): 30 x 60 in.; outward swing door. Supply-only price: $4,733 (soaking version (no jets), white).
-- [Meditub 3140](https://walkintubs4less.com/tubs/meditub-3140/): 31 x 40 in.; inward swing door. Supply-only price: $4,672 (soaking version (no jets), white).
-- [Meditub 3238](https://walkintubs4less.com/tubs/meditub-3238/): 32 x 38 in.; inward swing door. Supply-only price: $3,900 (soaking version (no jets), white).
+- [Meditub 3140](https://walkintubs4less.com/tubs/meditub-3140/): 31 x 40 in.; outward swing door. Supply-only price: $4,672 (soaking version (no jets), white).
+- [Meditub 3238](https://walkintubs4less.com/tubs/meditub-3238/): 32 x 38 in.; outward swing door. Supply-only price: $3,900 (soaking version (no jets), white).
 - [Meditub 3260](https://walkintubs4less.com/tubs/meditub-3260/): 32 x 60 in.; inward swing door. Supply-only price: $4,068 (soaking version (no jets), white).
 - [Meditub 3660](https://walkintubs4less.com/tubs/meditub-3660/): 36 x 60 in.; inward swing door. Supply-only price: $4,841 (soaking version (no jets), white).
 - [Rane RA2 Tahoe](https://walkintubs4less.com/tubs/rane-ra2-tahoe-2648/): 26 x 48 in.; inward swing door. Supply-only price: call for price.
 - [Rane RC2 Pacific](https://walkintubs4less.com/tubs/rane-rc2-pacific-2950/): 29 x 50 in.; inward swing door; seat height 20 in. Supply-only price: call for price.
 - [Rane RK12 Winnipeg](https://walkintubs4less.com/tubs/rane-rk12-winnipeg/): 33.25 x 61.5 in.; outward swing door. Supply-only price: call for price.
-- [Rane RB14 Mediterranean](https://walkintubs4less.com/tubs/rane-rb14-mediterranean-3360/): 33.5 x 60 in.; wide door. Supply-only price: call for price.
+- [Rane RB14 Mediterranean](https://walkintubs4less.com/tubs/rane-rb14-mediterranean-3360/): 33.5 x 60 in.; outward swing door. Supply-only price: call for price.
 - [Rane RR7-II Atlantic](https://walkintubs4less.com/tubs/rane-rr7-atlantic/): 34 x 73 in.; lift-up door door; seat height 21 in. Supply-only price: call for price.
 - [ANZZI Value Series 26 x 46](https://walkintubs4less.com/tubs/anzzi-value-2646/): 26 x 45.5 in.; wide door. Supply-only price: call for price.
 - [ANZZI Coupe Series 26 x 53](https://walkintubs4less.com/tubs/anzzi-coupe-2653/): 26 x 53 in.; wide door. Supply-only price: call for price.

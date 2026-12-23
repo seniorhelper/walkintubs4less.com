@@ -366,3 +366,12 @@ p{margin:0 0 1em}
 .ftr .credit-row{border-top:1px solid var(--line);margin-top:14px;padding-top:10px;text-align:center;font-size:13.5px;color:var(--mute)}
 .ftr .credit a{display:inline-block;padding:6px 4px;color:var(--ink);text-decoration:underline}
 .heart{color:#c81e23}
+
+/* 2026-12-23 collection pages */
+.tbl-wrap{position:relative}
+.prose .data thead th{background:var(--navy-d);color:#fff}
+.prose .tbl-wrap .data th,.prose .tbl-wrap .data td{border-width:0 0 1px}
+figure svg{max-width:100%;height:auto}
+.prose .tbl-wrap .data td,.prose .tbl-wrap .data th{white-space:normal}
+.way h3+p{margin-bottom:12px}
+@media print{.strip,.hdr,.ftr,.mbar,.band,.crumbs,.no-print,.hero .ctas,.trust,[class*="a11y"],[id*="bot"]{display:none!important}body{padding:0;font-size:12pt}.sheet{border:0;box-shadow:none;padding:0}.sec{padding:8px 0}#buy,.sec.alt,.sources{display:none!important}.tbl-wrap{overflow:visible;border:0}.tbl-wrap table,.prose .tbl-wrap table{min-width:0}.data td,.data th{white-space:normal!important;padding:4px 6px}.prose .data thead th,.data thead th{background:none;color:#000;position:static}.steps li,tr,figure{break-inside:avoid}.steps li::before{background:none;color:#000;border:1px solid #000}}
