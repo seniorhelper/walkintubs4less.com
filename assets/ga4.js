@@ -10,7 +10,8 @@
   function gtag() { window.dataLayer.push(arguments); }
   window.gtag = window.gtag || gtag;
   gtag("js", new Date());
-  gtag("config", ID, { transport_type: "beacon" });
+  /* Page address is sent without its query string: planner links carry room and bather notes there. */
+  gtag("config", ID, { transport_type: "beacon", page_location: location.origin + location.pathname, page_referrer: document.referrer ? document.referrer.split("?")[0] : "" });
   function load() {
     var s = document.createElement("script"); s.async = true;
     s.src = "https://www.googletagmanager.com/gtag/js?id=" + ID; document.head.appendChild(s);
