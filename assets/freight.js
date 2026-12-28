@@ -36,7 +36,7 @@
     Array.prototype.forEach.call(document.querySelectorAll("[data-frt-field]"), function (i) { i.value = note; });
     Array.prototype.forEach.call(document.querySelectorAll("[data-frt-sum]"), function (b) {
       if (!b.getAttribute("data-d")) { b.setAttribute("data-d", b.textContent); }
-      b.textContent = note ? note.replace(/^[^:]+: /, "") + " (" + name + ")" : b.getAttribute("data-d");
+      b.textContent = note ? note.replace(/^[^:]+: (freight )?/, "") + " (" + name + ")" : b.getAttribute("data-d");
     });
   }
   Array.prototype.forEach.call(sels, function (s) {

@@ -57,6 +57,10 @@
         var o = dr.classList.toggle("open");
         mb.setAttribute("aria-expanded", o ? "true" : "false");
       });
+      document.addEventListener("keydown", function (e) {
+        if (e.key !== "Escape" || !dr.classList.contains("open")) { return; }
+        dr.classList.remove("open"); mb.setAttribute("aria-expanded", "false"); mb.focus();
+      });
     }
     $$("[data-mega]").forEach(function (b) {
       var p = document.getElementById(b.getAttribute("aria-controls"));
@@ -76,8 +80,22 @@
       }
     });
     document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape") { $$(".mega.open").forEach(function (m) { m.classList.remove("open"); }); $$("[data-mega]").forEach(function (x) { x.setAttribute("aria-expanded", "false"); }); }
+      if (e.key === "Escape") { $$(".mega.open").forEach(function (m) { if (m.contains(document.activeElement)) { var b = $("[aria-controls='" + m.id + "']"); if (b) { b.focus(); } } m.classList.remove("open"); }); $$("[data-mega]").forEach(function (x) { x.setAttribute("aria-expanded", "false"); }); }
     });
+
+    /* ---- phones: hide the chat and accessibility buttons while a form or state picker is behind them ---- */
+    if ("IntersectionObserver" in window) {
+      var seen = [];
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (en) {
+          var i = seen.indexOf(en.target);
+          if (en.isIntersecting && i < 0) { seen.push(en.target); }
+          if (!en.isIntersecting && i >= 0) { seen.splice(i, 1); }
+        });
+        document.documentElement.classList.toggle("form-in-view", seen.length > 0);
+      }, { rootMargin: "-70% 0px 0px 0px" });
+      $$("form[data-lead], .frt, .frt-top").forEach(function (x) { io.observe(x); });
+    }
 
     /* ---- gallery ---- */
     var gm = $(".gal-main");
@@ -164,22 +182,43 @@
     var f = e.target;
     if (!f || !f.matches || !f.matches("form[data-lead]")) { return; }
     var err = f.querySelector(".err");
-    function stop(msg) {
+    /* show the message right under the field it is about, then bring that field into view */
+    function stop(msg, field) {
       e.preventDefault(); e.stopImmediatePropagation();
-      if (err && msg) { err.textContent = msg; err.hidden = false; err.setAttribute("tabindex", "-1"); err.focus(); }
+      if (!err || !msg) { return; }
+      Array.prototype.forEach.call(f.querySelectorAll("[aria-invalid]"), function (x) { x.removeAttribute("aria-invalid"); x.removeAttribute("aria-describedby"); });
+      if (!err.id) { err.id = (f.id || "form") + "-err"; }
+      var btn = f.querySelector("button[type=submit]");
+      if (!field) {
+        f.insertBefore(err, btn); err.textContent = msg; err.hidden = false; err.setAttribute("tabindex", "-1"); err.focus();
+        return;
+      }
+      var box = field.closest("label") || field;
+      box.parentNode.insertBefore(err, box.nextSibling);
+      err.textContent = msg; err.hidden = false;
+      field.setAttribute("aria-invalid", "true"); field.setAttribute("aria-describedby", err.id);
+      field.focus({ preventScroll: true });
+      (field.closest("label") || field.parentNode).scrollIntoView({ block: "center" });
+      var clear = function () {
+        field.removeAttribute("aria-invalid"); field.removeAttribute("aria-describedby");
+        if (field.getAttribute("data-err") === err.textContent) { err.hidden = true; }
+        field.removeEventListener("input", clear); field.removeEventListener("change", clear);
+      };
+      field.setAttribute("data-err", msg);
+      field.addEventListener("input", clear); field.addEventListener("change", clear);
     }
     var hp = f.querySelector("[name=_honey]");
     if (hp && hp.value.trim()) { stop(""); f.innerHTML = "<p role=status>Thank you.</p>"; return; }
     if (Date.now() - loaded < 3000) { stop("Please take a moment to check your details, then press send again."); return; }
     var name = f.querySelector("[name=name]"), phone = f.querySelector("[name=phone]"), zip = f.querySelector("[name=zip]"), consent = f.querySelector("[name=consent]");
-    if (!name.value.trim()) { stop("Please enter your name."); name.focus(); return; }
-    if ((phone.value.match(/\d/g) || []).length < 10) { stop("Please enter a 10-digit phone number so we can reach you."); phone.focus(); return; }
-    if (zip && !/^\d{5}(-\d{4})?$/.test(zip.value.trim()) && !/^[A-Za-z]\d[A-Za-z][ -]?\d[A-Za-z]\d$/.test(zip.value.trim())) { stop("Please enter a 5-digit ZIP code (or a Canadian postal code)."); zip.focus(); return; }
+    if (!name.value.trim()) { stop("Please enter your name.", name); return; }
+    if ((phone.value.match(/\d/g) || []).length < 10) { stop("Please enter a 10-digit phone number so we can reach you.", phone); return; }
+    if (zip && !/^\d{5}(-\d{4})?$/.test(zip.value.trim()) && !/^[A-Za-z]\d[A-Za-z][ -]?\d[A-Za-z]\d$/.test(zip.value.trim())) { stop("Please enter a 5-digit ZIP code (or a Canadian postal code).", zip); return; }
     var email = f.querySelector("[name=email]");
-    if (email && (email.required || email.value.trim()) && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email.value.trim())) { stop("Please enter an email address so we can send the written order."); email.focus(); return; }
+    if (email && (email.required || email.value.trim()) && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email.value.trim())) { stop("Please enter an email address so we can send the written order.", email); return; }
     var ack = f.querySelector("[name=ack_supply_only]");
-    if (ack && !ack.checked) { stop("Please tick the box to confirm you understand this request is for the tub only, without installation."); ack.focus(); return; }
-    if (consent && !consent.checked) { stop("Please tick the box so we're allowed to contact you about your request."); consent.focus(); return; }
+    if (ack && !ack.checked) { stop("Please tick the box to confirm you understand this request is for the tub only, without installation.", ack); return; }
+    if (consent && !consent.checked) { stop("Please tick the box so we're allowed to contact you about your request.", consent); return; }
     if (err) { err.hidden = true; }
   }, true);
 })();
